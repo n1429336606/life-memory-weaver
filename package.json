@@ -1,0 +1,20 @@
+{
+  "name": "life-memory-weaver",
+  "version": "0.1.0",
+  "description": "将人生点滴记忆整理为可追溯的成长轨迹、立体人物认知与传记素材库",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "pnpm build && node --test dist/tests/*.test.js",
+    "demo": "pnpm build && node dist/src/cli.js weave examples/memories.json",
+    "export:public": "pnpm build && node dist/src/cli.js public examples/memories.json"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0"
+  }
+}
